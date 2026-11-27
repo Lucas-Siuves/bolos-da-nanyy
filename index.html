@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bolos da Nanyy | Bolos artesanais em Belo Horizonte</title>
+  <meta name="description" content="Bolos sob encomenda em Belo Horizonte. Veja os bolos, tamanhos, preços e recheios e peça pelo WhatsApp.">
+  <meta name="theme-color" content="#2b1712">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <div class="progresso" id="progresso"></div>
+
+  <header class="nav" id="nav">
+    <a href="#inicio" class="marca" id="marca">Bolos da Nanyy</a>
+    <nav class="menu" id="menu">
+      <a href="#bolos">Bolos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#precos">Preços</a>
+      <a href="#recheios">Recheios</a>
+      <a href="#encomenda">Encomendar</a>
+    </nav>
+    <a class="btn btn-ouro pequeno nav-zap" id="nav-zap" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    <button class="hamb" id="hamb" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- TOPO -->
+  <section class="hero" id="inicio">
+    <div class="confete" id="confete" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-texto">
+        <span class="eyebrow claro rev">Confeitaria · Belo Horizonte</span>
+        <h1 class="rev" id="hero-titulo" style="--i:1">Bolos da Nanyy</h1>
+        <p class="hero-slogan rev" id="hero-slogan" style="--i:2"></p>
+        <div class="hero-botoes rev" style="--i:3">
+          <a class="btn btn-ouro" id="hero-botao" target="_blank" rel="noopener">Fazer encomenda</a>
+          <a class="btn btn-borda" href="#bolos">Ver os bolos</a>
+        </div>
+        <ul class="hero-selos rev" style="--i:4">
+          <li><strong>20</strong> anos de tradição</li>
+          <li><strong>100%</strong> sob encomenda</li>
+          <li><strong>15+</strong> recheios</li>
+        </ul>
+      </div>
+      <div class="hero-fotos" id="hero-fotos" aria-hidden="true"></div>
+    </div>
+    <a class="rolar" href="#bolos" aria-label="Rolar para os bolos"><span></span></a>
+  </section>
+
+  <!-- FAIXA EM MOVIMENTO -->
+  <div class="marquee" aria-hidden="true"><div class="faixa" id="faixa"></div></div>
+
+  <!-- CARROSSEL -->
+  <section id="bolos" class="secao">
+    <div class="cabeca rev">
+      <span class="eyebrow">Nossas criações</span>
+      <h2>Bolos que viram a <em>estrela</em> da festa</h2>
+    </div>
+    <div class="carrossel rev" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Fotos dos bolos">
+      <button class="seta esq" id="prev" type="button" aria-label="Bolo anterior">&#8249;</button>
+      <div class="trilho" id="galeria" tabindex="0"></div>
+      <button class="seta dir" id="next" type="button" aria-label="Próximo bolo">&#8250;</button>
+    </div>
+    <div class="pontos" id="pontos"></div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="sobre">
+    <div class="sobre-grid">
+      <div class="moldura rev" id="moldura">
+        <div class="moldura-img"></div>
+        <div class="selo-redondo"><strong>20</strong><span>anos de<br>tradição</span></div>
+      </div>
+      <div class="sobre-texto">
+        <span class="eyebrow rev">Nossa história</span>
+        <h2 class="rev" style="--i:1">Tradição que você <em>saboreia</em></h2>
+        <p class="rev" style="--i:2">Há 20 anos a <span class="js-nome">Bolos da Nanyy</span> faz parte das comemorações de Belo Horizonte. Cada bolo é feito sob encomenda, no tamanho, no tema e com o recheio que você escolher.</p>
+        <ul class="vantagens">
+          <li class="rev" style="--i:3"><b>Do seu jeito</b><span>Temas, nomes, cores e toppers personalizados.</span></li>
+          <li class="rev" style="--i:4"><b>Para qualquer ocasião</b><span>Aniversários, Natal, times do coração e muito mais.</span></li>
+          <li class="rev" style="--i:5"><b>Atendimento direto</b><span>Você conversa pelo WhatsApp e tira todas as dúvidas.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREÇOS -->
+  <section id="precos" class="secao">
+    <div class="cabeca rev">
+      <span class="eyebrow">Valores</span>
+      <h2>Tamanhos e <em>preços</em></h2>
+    </div>
+    <div class="precos" id="tabela"></div>
+    <p class="nota rev" id="horario"></p>
+  </section>
+
+  <!-- RECHEIOS -->
+  <section id="recheios" class="recheios-sec">
+    <div class="cabeca rev">
+      <span class="eyebrow claro">Escolha o seu</span>
+      <h2>Recheios <em>irresistíveis</em></h2>
+    </div>
+    <ul class="recheios" id="lista-recheios"></ul>
+    <p class="especial rev" id="recheios-especiais"></p>
+    <p class="nota claro rev" id="recheios-nota"></p>
+  </section>
+
+  <!-- COMO ENCOMENDAR -->
+  <section class="secao passos-sec">
+    <div class="cabeca rev">
+      <span class="eyebrow">Simples e rápido</span>
+      <h2>Como <em>encomendar</em></h2>
+    </div>
+    <ol class="passos">
+      <li class="rev"><span class="num">01</span><h3>Escolha o modelo</h3><p>Veja os bolos e diga qual tema você quer.</p></li>
+      <li class="rev" style="--i:1"><span class="num">02</span><h3>Tamanho e recheio</h3><p>Defina quantas fatias e o sabor do recheio.</p></li>
+      <li class="rev" style="--i:2"><span class="num">03</span><h3>Confirme no WhatsApp</h3><p>Combinamos data, valor e detalhes pela conversa.</p></li>
+    </ol>
+  </section>
+
+  <!-- FORMULÁRIO -->
+  <section id="encomenda" class="encomenda">
+    <div class="encomenda-caixa rev">
+      <div class="cabeca esq">
+        <span class="eyebrow">Faça sua encomenda</span>
+        <h2>Conte o que você <em>sonha</em></h2>
+        <p>Preencha e abriremos uma conversa no WhatsApp com tudo pronto.</p>
+      </div>
+      <form id="form" class="form">
+        <label>Seu nome
+          <input name="nome" required placeholder="Maria">
+        </label>
+        <label>Bolo desejado
+          <select name="bolo" id="select-bolo"></select>
+        </label>
+        <div class="duas">
+          <label>Tamanho
+            <select name="tamanho" id="select-tamanho"></select>
+          </label>
+          <label>Recheio
+            <select name="recheio" id="select-recheio"></select>
+          </label>
+        </div>
+        <label>Data da entrega
+          <input type="date" name="data">
+        </label>
+        <label>Observações (tema, nome, idade, cores)
+          <textarea name="obs" rows="3" placeholder="Ex.: aniversário de 5 anos, tema dinossauro"></textarea>
+        </label>
+        <button class="btn btn-ouro grande" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <div class="rodape-grid">
+      <div>
+        <div class="marca rodape-marca js-nome">Bolos da Nanyy</div>
+        <p id="rodape-slogan"></p>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <a href="#bolos">Bolos</a><a href="#precos">Preços</a><a href="#recheios">Recheios</a><a href="#encomenda">Encomendar</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a id="rodape-zap" target="_blank" rel="noopener"></a>
+        <a id="insta" target="_blank" rel="noopener" hidden>Instagram</a>
+        <span id="rodape-cidade"></span>
+      </div>
+    </div>
+    <p class="copy" id="copy"></p>
+  </footer>
+
+  <a class="flutuante" id="flutuante" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+
+  <script src="dados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
