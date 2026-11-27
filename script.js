@@ -71,11 +71,6 @@ $("galeria").innerHTML = BOLOS.map((b) => `
       <img src="${esc(b.foto)}" alt="${esc(b.nome)}" loading="lazy" style="object-position:${esc(b.pos || "center")}"
            onerror="this.remove()">
     </div>
-    <div class="legenda">
-      <h3>${esc(b.nome)}</h3>
-      <a class="btn btn-ouro pequeno" target="_blank" rel="noopener"
-         href="${zap(`Olá! Tenho interesse no ${b.nome}. Pode me passar mais informações?`)}">Encomendar</a>
-    </div>
   </article>`).join("");
 
 // ---------- Carrossel em loop ----------
@@ -176,8 +171,6 @@ $("recheios-especiais").textContent = "✦ Recheios especiais: " + RECHEIOS.espe
 $("recheios-nota").textContent = RECHEIOS.nota;
 
 // ---------- Formulário de encomenda ----------
-$("select-bolo").innerHTML =
-  BOLOS.map((b) => `<option>${esc(b.nome)}</option>`).join("") + "<option>Outro modelo / personalizado</option>";
 $("select-tamanho").innerHTML =
   PRECOS.map((p) => `<option>${esc(p.item)} (${esc(p.obs.toLowerCase())}) - ${esc(p.preco)}</option>`).join("") +
   "<option>Ainda não sei</option>";
@@ -191,7 +184,6 @@ $("form").addEventListener("submit", (e) => {
   const data = f.get("data") ? f.get("data").split("-").reverse().join("/") : "a combinar";
   const linhas = [
     `Olá! Sou ${f.get("nome")} e gostaria de encomendar um bolo.`,
-    `Bolo: ${f.get("bolo")}`,
     `Tamanho: ${f.get("tamanho")}`,
     `Recheio: ${f.get("recheio")}`,
     `Data da entrega: ${data}`,
