@@ -174,9 +174,6 @@ $("recheios-nota").textContent = RECHEIOS.nota;
 $("select-tamanho").innerHTML =
   PRECOS.map((p) => `<option>${esc(p.item)} (${esc(p.obs.toLowerCase())}) - ${esc(p.preco)}</option>`).join("") +
   "<option>Ainda não sei</option>";
-$("select-recheio").innerHTML =
-  RECHEIOS.simples.map((r) => `<option>${esc(r)}</option>`).join("") +
-  "<option>Recheio especial (consultar valor)</option><option>Outro sabor</option>";
 
 $("form").addEventListener("submit", (e) => {
   e.preventDefault();
@@ -185,7 +182,6 @@ $("form").addEventListener("submit", (e) => {
   const linhas = [
     `Olá! Sou ${f.get("nome")} e gostaria de encomendar um bolo.`,
     `Tamanho: ${f.get("tamanho")}`,
-    `Recheio: ${f.get("recheio")}`,
     `Data da entrega: ${data}`,
   ];
   if (f.get("obs")) linhas.push(`Observações: ${f.get("obs")}`);
