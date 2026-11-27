@@ -1,4 +1,4 @@
-/* Paleta: marrons de chocolate, cremes, vinho e um toque de dourado */
+﻿/* Paleta: marrons de chocolate, cremes, vinho e um toque de dourado */
 :root {
   --escuro: #2b1712;
   --marrom-escuro: #41271f;
@@ -227,8 +227,4 @@ img { max-width: 100%; display: block; }
   .moldura { max-width: 300px; }
   .selo-redondo { width: 104px; height: 104px; left: -10px; }
   .selo-redondo strong { font-size: 2.1rem; }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .js .rev { opacity: 1; transform: none; }
 }

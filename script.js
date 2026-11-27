@@ -1,9 +1,9 @@
-// Monta a página a partir de dados.js. Normalmente você não precisa editar este arquivo.
+﻿// Monta a página a partir de dados.js. Normalmente você não precisa editar este arquivo.
 
 const $ = (id) => document.getElementById(id);
 const zap = (texto) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(texto)}`;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const reduzir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduzir = false; // efeitos sempre ativos
 
 // ---------- Textos gerais ----------
 document.title = `${CONFIG.nome} | Bolos artesanais em ${CONFIG.cidade.split(" - ")[0]}`;
