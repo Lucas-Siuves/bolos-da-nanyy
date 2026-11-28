@@ -34,7 +34,7 @@ $("hero-fotos").innerHTML = DESTAQUES.slice(0, 3).map((src, i) =>
 
 (() => {
   if (reduzir) return;
-  const cores = ["#e7c98a", "#c9a25c", "#913022", "#f5eadd", "#d46a57"];
+  const cores = ["#ffc7d6", "#f0899f", "#c8416f", "#fdeef1", "#a8e0d1"];
   $("confete").innerHTML = Array.from({ length: 26 }, () => {
     const l = Math.random() * 100, dur = 12 + Math.random() * 16, atr = -Math.random() * 24;
     return `<span style="left:${l}%;background:${cores[Math.floor(Math.random() * cores.length)]};animation-duration:${dur}s;animation-delay:${atr}s;transform:rotate(${Math.random() * 360}deg)"></span>`;
