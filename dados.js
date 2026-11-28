@@ -21,6 +21,9 @@ const BOLOS = [
   { nome: "Bolo de Natal",     foto: "img/natal.jpg",        emoji: "🎄" },
   { nome: "Bolo Borboletas",   foto: "img/borboletas.jpg",   emoji: "🦋" },
   { nome: "Bolo com Rosas",    foto: "img/rosas.jpg",        emoji: "🌹" },
+  { nome: "Bolo Flores Amarelas",   foto: "img/flores-amarelas.jpg",   emoji: "🌼" },
+  { nome: "Bolo Moana",             foto: "img/moana.jpg",             emoji: "🌺" },
+  { nome: "Bolo Baby Looney Tunes", foto: "img/baby-looney-tunes.jpg", emoji: "🐰" },
 ];
 
 // Fotos do topo da página (precisam existir em BOLOS acima)
