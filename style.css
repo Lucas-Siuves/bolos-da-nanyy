@@ -172,10 +172,10 @@ img { max-width: 100%; display: block; }
 
 /* ---------- Passos ---------- */
 .passos { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; counter-reset: p; }
-.passos li { position: relative; padding: 2.2rem 1.6rem 1.6rem; background: #fff; border-radius: 22px; border: 1px solid var(--bege); transition: transform .4s var(--ease), box-shadow .4s; }
+.passos li { position: relative; padding: 1.8rem 1.6rem 1.6rem; background: #fff; border-radius: 22px; border: 1px solid var(--bege); transition: transform .4s var(--ease), box-shadow .4s; }
 .passos li:hover { transform: translateY(-6px); box-shadow: 0 20px 38px rgba(74,39,53,.14); }
-.num { position: absolute; top: -1.4rem; left: 1.4rem; font-size: 3rem; font-weight: 800; line-height: 1; color: var(--creme-claro); -webkit-text-stroke: 2px var(--ouro); }
-.passos h3 { font-size: 1.3rem; margin: .6rem 0 .4rem; }
+.num { display: inline-flex; align-items: center; justify-content: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: linear-gradient(135deg, var(--ouro-claro), var(--ouro)); color: var(--escuro); font: 800 1.15rem/1 var(--sans); font-variant-numeric: lining-nums tabular-nums; letter-spacing: .02em; box-shadow: 0 8px 18px rgba(240,137,159,.35); }
+.passos h3 { font-size: 1.3rem; margin: 1rem 0 .4rem; }
 .passos p { opacity: .85; }
 
 /* ---------- Formulário ---------- */
