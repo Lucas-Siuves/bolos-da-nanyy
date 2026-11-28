@@ -16,7 +16,7 @@ const CONFIG = {
 const BOLOS = [
   { nome: "Bolo Naruto",       foto: "img/naruto.jpg",       emoji: "🍥" },
   { nome: "Bolo Cruzeiro",     foto: "img/cruzeiro.jpg",     emoji: "⚽" },
-  { nome: "Bolo Galo",         foto: "img/galo.jpg",         emoji: "🐓", pos: "center 12%" },
+  { nome: "Bolo Galo",         foto: "img/galo.jpg",         emoji: "🐓" },
   { nome: "Bolo Homem-Aranha", foto: "img/homem-aranha.jpg", emoji: "🕷️" },
   { nome: "Bolo de Natal",     foto: "img/natal.jpg",        emoji: "🎄" },
   { nome: "Bolo Borboletas",   foto: "img/borboletas.jpg",   emoji: "🦋" },
