@@ -7,7 +7,7 @@ const reduzir = false; // efeitos sempre ativos
 
 // ---------- Textos gerais ----------
 document.title = `${CONFIG.nome} | Bolos artesanais em ${CONFIG.cidade.split(" - ")[0]}`;
-$("marca").textContent = CONFIG.nome;
+$("marca").setAttribute("aria-label", `${CONFIG.nome} - início`);
 document.querySelectorAll(".js-nome").forEach((el) => (el.textContent = CONFIG.nome));
 (() => {
   const p = CONFIG.nome.split(" "); const ultimo = p.pop();

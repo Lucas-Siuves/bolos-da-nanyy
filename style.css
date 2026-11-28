@@ -49,6 +49,14 @@ img { max-width: 100%; display: block; }
   transition: background .35s, padding .35s, box-shadow .35s, color .35s; }
 .nav.solido { background: rgba(255,250,246,.92); backdrop-filter: blur(10px); padding: .65rem 1.6rem; box-shadow: 0 2px 18px rgba(74,39,53,.14); color: var(--marrom-escuro); }
 .marca { font-size: 1.45rem; font-weight: 700; text-decoration: none; letter-spacing: .01em; margin-right: auto; }
+.marca-logo { display: block; position: relative; height: clamp(52px, 6vw, 74px); line-height: 0; transition: height .35s; }
+.marca-logo img { height: 100%; width: auto; display: block; transition: opacity .35s; }
+.marca-logo .logo-escuro { position: absolute; inset: 0 auto auto 0; opacity: 0; }
+.nav.solido .marca-logo { height: clamp(44px, 4.6vw, 58px); }
+.nav.solido .logo-claro { opacity: 0; }
+.nav.solido .logo-escuro { opacity: 1; }
+.nav.menu-aberto .logo-claro { opacity: 1; }
+.nav.menu-aberto .logo-escuro { opacity: 0; }
 .menu { display: flex; gap: 1.6rem; }
 .menu a { position: relative; text-decoration: none; font-weight: 700; font-size: .95rem; padding: .2rem 0; }
 .menu a::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 2px; background: var(--ouro); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
